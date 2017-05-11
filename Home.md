@@ -1,5 +1,5 @@
 # Welcome to the LearnOpenGL wiki!
-## Topics will be divided in following major catageroies.
+##  --Topics--
 1. Getting Started
      1. Hello Window.
      2. Hello Trinanle.
